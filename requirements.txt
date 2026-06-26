@@ -1,0 +1,7 @@
+opencv-python
+ultralytics
+numpy
+pyttsx3
+twilio
+requests
+sounddevice
