@@ -126,4 +126,5 @@ Python · OpenCV · YOLOv8 (Ultralytics) · pyttsx3 · Twilio · ImgBB · Kotlin
 
 ## Authors
 
-Nipun Sujesh · Kripa Sekar
+Nipun Sujesh · Kripa Sekar . Anjitha J
+
